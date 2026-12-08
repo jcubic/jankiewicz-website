@@ -139,6 +139,26 @@
           Fot. <a href="https://commons.wikimedia.org/wiki/File:Wzlot_2026_RD_072.jpg" target="_blank" rel="noopener">Robert Drózd</a>, licencja: <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons.
         </p>
       </li>
+      <li itemscope itemtype="https://schema.org/ImageObject">
+        <img itemprop="contentUrl" src="/images/jakub-jankiewicz-jednodniwka-2026.webp" alt="Jakub T. Jankiewicz z mikrofonem" />
+        <meta itemprop="caption" content="Jakub T. Jankiewicz - Jednodniówka Katowice 2026" />
+        <meta itemprop="license" content="https://creativecommons.org/licenses/by-sa/4.0/" />
+        <meta itemprop="acquireLicensePage" content="https://commons.wikimedia.org/wiki/File:Konfencja_-_jednodniówka_listopad_2026_MK_-_74.jpg" />
+        <meta itemprop="creditText" content="Marcin Kaniak" />
+        <meta itemprop="copyrightNotice" content="© Marcin Kaniak, CC BY-SA 4.0" />
+        <span itemprop="creator" itemscope itemtype="https://schema.org/Person">
+          <meta itemprop="name" content="Marcin Kaniak" />
+        </span>
+        <p>
+          <span itemprop="about" itemscope itemtype="https://schema.org/Person">
+            <span itemprop="name">Jakub T. Jankiewicz</span>
+          </span>
+          podczas prezentacji w Katowicach na Jednodniówce Edukacyjnej w 2026 roku. 
+        </p>
+        <p class="photo-credit">
+          Fot: <a href="https://commons.wikimedia.org/wiki/File:Konfencja_-_jednodniówka_listopad_2026_MK_-_74.jpg" target="_blank" rel="noopener">Marcin Kaniak</a>, licencja: <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons.
+        </p>
+      </li>
     </ul>
 
         <h2>Autoportrety</h2>
